@@ -1,0 +1,126 @@
+/* Page background */
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, #f0e6d2, #d6cfc4);
+}
+
+/* Container (Book Page) */
+.container {
+  max-width: 480px;
+  margin: 30px auto;
+  background: #fffdf8;
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 
+    0 10px 25px rgba(0,0,0,0.2),
+    inset 0 0 0 1px #e0d6c8;
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.container:hover {
+  transform: translateY(-2px);
+}
+
+/* Book spine */
+.container::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 14px;
+  height: 100%;
+  background: linear-gradient(to right, #b59b7a, #e8dccb);
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+/* Footer */
+.container::after {
+  content: "Balbal E-Dictionary";
+  display: block;
+  text-align: center;
+  font-size: 12px;
+  margin-top: 20px;
+  color: #9c8b75;
+}
+
+/* Title */
+h1 {
+  font-family: "Georgia", serif;
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 25px;
+  color: #4a3b2a;
+  border-bottom: 2px solid #c9b79c;
+  padding-bottom: 10px;
+}
+
+/* Search input (sticky note style) */
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-family: "Georgia", serif;
+  border: 1px solid #c9b79c;
+  border-radius: 8px;
+  background: #fffdf8;
+  outline: none;
+  box-shadow: inset 0 3px 6px rgba(0,0,0,0.1);
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+  border-color: #8b6f47;
+  box-shadow: 0 0 8px rgba(139,111,71,0.4);
+}
+
+/* Result Cards */
+.result-card {
+  margin-top: 20px;
+  padding: 16px 20px;
+  background: #fffdf8;
+  border-left: 6px solid #8b6f47;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.result-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* Word title */
+.result-card h2 {
+  font-size: 19px;
+  color: #5a3e1b;
+  margin: 0 0 6px 0;
+}
+
+/* Word meaning */
+.result-card p {
+  font-size: 15px;
+  color: #3b2f23;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Hint text */
+.hint {
+  color: #7a6a52;
+  font-style: italic;
+  text-align: center;
+  display: block;
+  margin-top: 15px;
+}
+
+/* Highlight matching letters */
+.highlight {
+  background-color: #fff2a8;
+  border-radius: 3px;
+  padding: 0 2px;
+}
